@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA Beauty | Email Marketing</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f5f2;
+            color: #252525;
+        }
+
+        header {
+            text-align: center;
+            padding: 65px 20px;
+            background: #24211f;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 38px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            color: #d8c6b8;
+            font-size: 15px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #777;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 12px;
+            border: 1px solid #eee3dc;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px #00000012;
+        }
+
+        .number {
+            color: #a47c60;
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.6;
+            min-height: 65px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 11px 18px;
+            background: #292421;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .card a:hover {
+            background: #a47c60;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            font-size: 13px;
+        }
+
+        @media(max-width: 750px) {
+            .projects {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 500px) {
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>NOVA BEAUTY</h1>
+        <p>Email Marketing Portfolio</p>
+    </header>
+
+    <main class="container">
+
+        <div class="section-title">
+            <h2>My Email Projects</h2>
+            <p>Explore my collection of creative email designs.</p>
+        </div>
+
+        <div class="projects">
+
+            <div class="card">
+                <div class="number">PROJECT 01</div>
+                <h3>Welcome Email</h3>
+                <p>A warm welcome message for new customers.</p>
+                <a href="./Welcome%20Email/index.html">View Email →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 02</div>
+                <h3>Shipping Confirmation</h3>
+                <p>An email informing customers that their order has been shipped.</p>
+                <a href="./Shipping%20Confirmation%20Email/index.html">View Email →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 03</div>
+                <h3>Promotional Email</h3>
+                <p>A promotional campaign highlighting special offers.</p>
+                <a href="./Promotional%20Email/index.html">View Email →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 04</div>
+                <h3>Delivery Confirmation</h3>
+                <p>An email confirming successful order delivery.</p>
+                <a href="./Delivery%20Confirmation%20Email/index.html">View Email →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 05</div>
+                <h3>Confirmed Email</h3>
+                <p>A confirmation email designed for customers.</p>
+                <a href="./confirmed%20email/index.html">View Email →</a>
+            </div>
+
+            <div class="card">
+                <div class="number">PROJECT 06</div>
+                <h3>Abandoned Cart Email</h3>
+                <p>A reminder encouraging customers to complete their purchase.</p>
+                <a href="./Abandoned%20Cart%20Email/index.html">View Email →</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Designed by Khadija El Amrani | 2026</p>
+    </footer>
+
+</body>
+
+</html>
